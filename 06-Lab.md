@@ -7,7 +7,7 @@ Filter: When you want to get rid of some irrelevant elements in a list
 
 Composition: When you want to apply 1 function after another
 ***
-## Examples for foldr and foldl
+# Examples for foldr and foldl
 ```
 fun listToString [] = ""
   | listToString (x::xs) = x^listToString(xs)
@@ -33,7 +33,7 @@ val prod = foldl op* 1
 val rev = foldl op:: []
 ```
 ***
-## Mapping function
+# Mapping function
 ```
 fun map f [] = []
   | map f (x::xs) = (f x)::(map f xs)
@@ -61,7 +61,7 @@ L: 'a list
 filter: ('a -> bool)-> 'a list -> 'a list
 ```
 ***
-## Function Composition
+# Function Composition
 ```
 fun o  (f, g) = (fn x => f(g(x)))
 Type of composition: ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)
