@@ -2,7 +2,9 @@ Feb 20, 2019 (Lab)
 Higher Order Functions
 
 Map: When you want to apply some transformation ot everything in some list
+
 Filter: When you want to get rid of some irrelevant elements in a list
+
 Composition: When you want to apply 1 function after another
 ***
 ## Examples for foldr and foldl
