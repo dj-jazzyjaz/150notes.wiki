@@ -61,7 +61,6 @@ Note: we can use "op ="" to represent the function of equals between strings
 In this context, it is the same as fn(a: string, b:string) => a=b  
 As long as we have an equality function for our polymorphic type, fn(a: "a, b: a") => a=b) we are good  
 ```
-=> NONE
 lookup(op =, "b", L) => SOME(2)
 ```
 Eqaulity types: int, string, bool, char, unit 
