@@ -54,11 +54,13 @@ fun lookup(eq: 'a*'a->bool, x: 'a, []:('a*'b) list): 'b option = None
 
 val L:(string * int) list = zip(["a", "b", "c"], [1, 2, 3, 4, 5])
 (*[[("a", 1), ("b", 2), ("c", 3)]/L]*)
-lookup(op =, "d", L) (*Note: we can use "op ="" to represent the function of equals between strings*)
-                     (*"op" takes an infix operator and turns into into a function, "unfixing" it. i.e., 3 + 4 ~= (op +)(3, 4) *)
-                     (* In this context, it is the same as fn(a: string, b:string) => a=b *)
-                     (* As long as we have an equality function for our polymorphic type, fn(a: "a, b: a") => a=b) we are good *)
-
+lookup(op =, "d", L) => NONE
+```
+Note: we can use "op ="" to represent the function of equals between strings  
+"op" takes an infix operator and turns into into a function, "unfixing" it. i.e., 3 + 4 ~= (op +)(3, 4)  
+In this context, it is the same as fn(a: string, b:string) => a=b  
+As long as we have an equality function for our polymorphic type, fn(a: "a, b: a") => a=b) we are good  
+```
 => NONE
 lookup(op =, "b", L) => SOME(2)
 ```
@@ -78,12 +80,10 @@ fun outer(x, y, z) = 2 * (x + z)
   outer: int*'a*int -> int
 
 fun outer'(x, y, z) = x + z 
-```
   Candidates: 
     outer': int*'a*int -> int
     or outer': real*'a*real -> real
   Solution: SML automatically assumes +, -, etc applies to ints unless explicitly typed
-```
 fun outer'(x:real, y, z) = x + z
 
 fun f x = f x 
