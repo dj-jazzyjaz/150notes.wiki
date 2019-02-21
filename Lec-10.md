@@ -1,7 +1,7 @@
 Feb 19, 2019
 
-What does the type int->int->int mean? \\
-int->(int->int) function that takes an int and returns a int->int function
+What does the type int->int->int mean?  
+int->(int->int) function that takes an int and returns a int->int function  
 ```
 fun plus (x: int): int -> int =
   fn (y:int) => x + y
@@ -20,11 +20,11 @@ plus 3 4
 
 fun add(x, y) = x + y
 ```
-Look at the types:
-add : int * int -> int
-plus: int-> int -> int
-Notice that we have * vs ->
-plus is the "curried" version of add
+Look at the types:  
+add : int * int -> int  
+plus: int-> int -> int  
+Notice that we have * vs ->  
+plus is the "curried" version of add  
 ```
 fun plus (x: int) (y: int): int = x + y
 (syntactic sugar for what we had before)
@@ -50,16 +50,16 @@ fun filter (p: 'a->bool)([]: 'a list): 'a list = []
 
 val keepevens = filter (fn n => n mod 2 = 0) 
 ```
-What is the type of keepevens?
-  keepevens gives filter the argument int->bool, thus instantiating the 'a to int
-  So, keepevens: int list -> int list
+What is the type of keepevens?  
+  keepevens gives filter the argument int->bool, thus instantiating the 'a to int  
+  So, keepevens: int list -> int list  
 ```
 keepevens[~1, 0, 3, 2, 4, 7] => [0, 2, 4]
 ``` 
-  same as filter (fn n=>n mod 2 = 0) [7, 2, 8, 9] => [2, 8]
-  But, this doesn't take advantage of curried form
-  With this form, we always need a tuple including both arguments
-  With currying, we can just input the first argument
+  same as filter (fn n=>n mod 2 = 0) [7, 2, 8, 9] => [2, 8]  
+  But, this doesn't take advantage of curried form  
+  With this form, we always need a tuple including both arguments  
+  With currying, we can just input the first argument  
 
 ```
 map: ('a -> 'b) -> 'a list -> 'b list
@@ -69,9 +69,9 @@ fun map f [] = []
 
 map (fn n => 2*n) [1, ~3, 4] => [2, ~6, 8]
 ```  
-  What is the work of map? 
-  Given that the function is constant, O(n)
-  Note: if we don't input a list, then it is O(1)
+  What is the work of map?  
+  Given that the function is constant, O(n)  
+  Note: if we don't input a list, then it is O(1)  
 ```
 val double = map(fn n => 2*n)
 (double: int list->int list)
