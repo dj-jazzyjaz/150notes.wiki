@@ -91,9 +91,9 @@ uses an accumlator function
 
 foldr f z [x1, ..., xn] ~= ... f(xn-1, f(xn, z)) ...)
 ```
-z is the base case
-[x1 .. xn] is the list
-f is the function you apply to element of array and base case element
+z is the base case  
+[x1 .. xn] is the list  
+f is the function you apply to element of array and base case element  
 
 ```
 foldr (op +) 0 [1 2 3 4] => 10
