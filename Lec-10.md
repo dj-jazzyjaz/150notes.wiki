@@ -1,7 +1,6 @@
 Feb 19, 2019
 
-What does the type int->int->int mean? 
-
+What does the type int->int->int mean? \\
 int->(int->int) function that takes an int and returns a int->int function
 ```
 fun plus (x: int): int -> int =
