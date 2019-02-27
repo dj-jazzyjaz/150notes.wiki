@@ -29,7 +29,7 @@ add 3 4 (fn r=>mult r 5 Int.toString)  (=> "35")
 ```
 You can think of this like "pipes"
 ***
-###Example 1
+### Example 1
 ```
 (*sum : int list->int *)
 fun sum [] = 0
@@ -87,7 +87,7 @@ Peel off a "prefix" from the left subtree and pass the rest to the continuation
 
 fun treematch T L = prefix T L null [null checks if list is empty]
 ```
-## Example 3
+### Example 3
 ```
                               success c   failure c
 (*search: ('a->bool)->'a tree->('a->b')->(unit->b')->b')
