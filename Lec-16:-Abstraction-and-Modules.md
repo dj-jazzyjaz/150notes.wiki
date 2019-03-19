@@ -99,3 +99,5 @@ structure BST :> DICT =
           | LESS => lookup(L, k)    [Look in the left tree]
           | GREATER => lookup(R, k) [Look in the right tree]
 ```
+
+Key bug: this datatype is not exposed, but people may try to pattern match on BST tree using Empty. Empty will catch everything since it's just a standard identifier. You don't have access to the underlying Empty, so don't try to use it!
