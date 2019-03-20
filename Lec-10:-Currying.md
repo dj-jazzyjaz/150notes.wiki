@@ -117,7 +117,7 @@ Work: when function is constant, O(n)
 fun foldr f z [] = z
   | foldr f z (x::xs) = 
 
-fun foldl f z [] = zsssssssssssssss
+fun foldl f z [] = z
   | foldl f z (x::xs) = foldl f (f(x, z)) xs
 This is tail recursive, since we are calculating the current state and then assuming that past states of caller have already been computed.
 
@@ -131,8 +131,9 @@ Listforalll
 List.exists p [] ~= false
 List.forall p [] ~= true
 ```
-
-
+Foldl vs Foldr  
+foldl: the leftmost element gets used first and then in every subsequent computation we use the results that involved elements from the left side first  
+foldr: we start the computation on the right side and the leftmost element isn’t used until we’ve gone through all the other elements.
 
 
 
