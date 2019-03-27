@@ -48,7 +48,7 @@ fun f(x:int, y:int):int =
     z + y
   end
 ```
-What is horriblecomputation got 10 months?  
+What if horriblecomputation took 10 months?  
 Three calls would take 30 months!!
 ```
 fun g(x: int)(y: int):int = 
