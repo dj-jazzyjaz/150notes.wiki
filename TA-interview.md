@@ -80,6 +80,9 @@ O(n) work
 O(logn) span
 f is constant
 w & s
+
+
+
 ```
 ### Note on implementation
 ```
