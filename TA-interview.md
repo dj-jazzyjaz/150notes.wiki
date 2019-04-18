@@ -6,6 +6,7 @@ A directed acyclic graph with a distinguished source and sink
 Fork: computation splits
 Joint: bring branches back together
 
+```
 Types of Cost Graphs:
 (1) A single expression
 .   <-- both source and sink
@@ -26,11 +27,11 @@ G1 G2  <-- Do G1 and G2 at the same time
   .   <-- sink
 Source connects into G1's and G2's source
 G1's and G2's sink connect to overall sink
+```
+Work of compuation = # of nodes in cost graph  
+Span of computation = # of nodes in longest path in the cost graph  
 
-Work of compuation = # of nodes in cost graph
-Span of computation = # of nodes in longest path in the cost graph
-
-## Sequence
+### Sequence
 ```
 signature SEQUENCE =
   sig
