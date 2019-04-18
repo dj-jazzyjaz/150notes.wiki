@@ -1,12 +1,8 @@
-Parallelism
-
+```
 Cost graph: tool for reasoning about code and figuring out how well it can be parallelized  
 A directed acyclic graph with a distinguished source and sink
-
 Fork: computation splits
 Joint: bring branches back together
-
-```
 Types of Cost Graphs:
 (1) A single expression
 .   <-- both source and sink
