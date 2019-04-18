@@ -23,10 +23,10 @@ G1 G2  <-- Do G1 and G2 at the same time
   .   <-- sink
 Source connects into G1's and G2's source
 G1's and G2's sink connect to overall sink
-```
 Work of compuation = # of nodes in cost graph  
 Span of computation = # of nodes in longest path in the cost graph  
-```
+
+
 signature SEQUENCE =
   sig
     type 'a seq [abstract]
