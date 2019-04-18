@@ -41,9 +41,9 @@ signature SEQUENCE =
     val map: ('a->'b)->'a seq->'b seq
     val reduce: ('a*'a->'a)->'a->'a seq->'a 
   end
-
-signature Seq :> SEQUENCE = 
-    Seq.empty ()   ~= <> [in our notation]
+```
+### Tabulate
+```
     Seq.tabulate f n ~=  <f(0), ..., f(n-1)> if n >=0 (otws raise Range)
       
     Cost graph spec of tabulate:
@@ -55,7 +55,9 @@ signature Seq :> SEQUENCE =
     Work: O(n)
     Span: 3 = O(1)
     Assuming that G's are constant
-
+```
+### Map
+```
     Seq.map f <x1 ... xn> ~= <f(x1)...f(xn)>
     Spec:
       source 
@@ -63,9 +65,10 @@ signature Seq :> SEQUENCE =
     G0 G1... Gn-1  
      \ |     /
        sink
-
-    *fold: Note that we cannot do any useful parallelism! However, if we constrain the function to be associative. We call this _reduce_
-
+```
+### Reduce
+    *fold: Note that we cannot do any useful parallelism! However, if we constrain the function to be associative. We call this _reduce_  
+```
     Seq.reduce f z <x1...xn> ~= x1 & x2 & ... & xn & z
     where f is associative and x & y = f(x, y)
 
@@ -79,6 +82,7 @@ O(n) work
 O(logn) span
 f is constant
 w & s
+```
 
 
   Seq.length <x1,...,xn> ~= n
