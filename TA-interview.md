@@ -67,7 +67,7 @@ signature SEQUENCE =
        sink
 ```
 ### Reduce
-    *fold: Note that we cannot do any useful parallelism! However, if we constrain the function to be associative. We call this _reduce_  
+*fold: Note that we cannot do any useful parallelism! However, if we constrain the function to be associative. We call this _reduce_  
 ```
     Seq.reduce f z <x1...xn> ~= x1 & x2 & ... & xn & z
     where f is associative and x & y = f(x, y)
@@ -83,7 +83,8 @@ O(logn) span
 f is constant
 w & s
 ```
-
+### Note on implementation
+```
 
   Seq.length <x1,...,xn> ~= n
     Spec: .
