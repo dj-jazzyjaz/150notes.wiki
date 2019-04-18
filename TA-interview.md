@@ -26,8 +26,6 @@ G1's and G2's sink connect to overall sink
 ```
 Work of compuation = # of nodes in cost graph  
 Span of computation = # of nodes in longest path in the cost graph  
-
-Sequence  
 ```
 signature SEQUENCE =
   sig
