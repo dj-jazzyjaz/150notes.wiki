@@ -13,7 +13,7 @@ Sidebar
 [Lec 10: Currying](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-10:-Currying)  
 [Lec 11: Staged Computation](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-11:-Stage-Computation)  
 [Lec 12: Continuations](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-11:-Continuations)  
-[Lec 13: Exceptions](https://github.com/dj-jazzyjaz/150notes/wiki/Lec- 13:-Exceptions)  
+[Lec 13: Exceptions](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-13:-Exceptions)  
 [Lec 15: Regular Expressions Pt 2](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-15:-Regular-Expressions-Pt-2)  
 [Lec 16: Abstraction and Modules](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-16:-Abstraction-and-Modules)  
 [Lec 17: Functors](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-17:-Functors)  
