@@ -1,1 +1,23 @@
 Sidebar
+
+[Lab 6: Higher Order Functions](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-06:-Higher-Order-Functions)
+[Lab 7: CPS](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-07:-CPS)
+[Lab 8: Exceptions and Regex](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-08:-Exceptions-and-Regex)
+[Lab 9: Modules](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-9:-Modules)
+[Lab 11: Sequences](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-11:-Sequence)
+[Lab 13: Lazy Programming](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-13:-Lazy-programming)
+[Lab 14: Imperative](https://github.com/dj-jazzyjaz/150notes/wiki/Lab-14:-Imperative)
+
+[Lec 8: Sorting](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-8:-Sorting)
+[Lec 9: Polymorphism](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-9:-Polymorphism)
+[Lec 10: Currying](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-10:-Currying)
+[Lec 11: Staged Computation](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-11:-Stage-Computation)
+[Lec 12: Continuations](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-11:-Continuations)
+[Lec 13: Exceptions](https://github.com/dj-jazzyjaz/150notes/wiki/Lec- 13:-Exceptions)
+[Lec 15: Regular Expressions Pt 2](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-15:-Regular-Expressions-Pt-2)
+[Lec 16: Abstraction and Modules](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-16:-Abstraction-and-Modules)
+[Lec 17: Functors](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-17:-Functors)
+[Lec 18: Red Black Trees](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-18:-Red-Black-Trees)
+[Lec 19: Sequences in Parallel](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-19:-Sequence-in-Parallel)
+[Lec 22: Lazy Programming](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-22:-Lazy-Programming)
+[Lec 23: Refs](https://github.com/dj-jazzyjaz/150notes/wiki/Lec-23:-refs)
